@@ -1,0 +1,20 @@
+{
+  "name": "sislab-wiener-lab",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "sislab-wiener-lab": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "compile": "pkg index.js --targets node18-win-x64 --output sislab-wiener-lab.exe"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "serialport": "^13.0.0",
+    "yargs": "^18.0.0"
+  }
+}
