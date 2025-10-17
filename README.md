@@ -18,9 +18,9 @@ Requisitos:
 Instalación:
 1. Clona el repositorio:
    git clone https://github.com/JAlejandroRP/wiener-lab-counter-19
-   cd wiener-lab-counter-19
+2. ```cd wiener-lab-counter-19```
 
-2. Instala las dependencias:
+3. Instala las dependencias:
    npm install
 
 Uso:
